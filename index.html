@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eran Mizrahi — Website</title>
+  <link href="/styles/reset.css" rel="stylesheet" />
+  <link href="/styles/main.css" rel="stylesheet" />
+</head>
+
+<body>
+  <header role="banner">
+    <h1>Eran's Website</h1>
+  </header>
+
+  <main>
+    <div class="first_container">
+      <div class="img_container">
+        <img src="/CHA_7467.jpg" alt="My Picture" class="profile-img">
+      </div>
+
+      <div class="para_container">
+        <p class="summarize_para">
+          I'm Eran Mizrahi, 26 years old and originally from Jerusalem. I am a highly motivated and multidisciplinary student currently enrolled in the MATAR Excellence Program at the Hebrew University of Jerusalem, while simultaneously pursuing a B.A. in Business Administration. I possess a strong foundation in technical skills, including Python, C/C++, Web Development (React), and Data Analysis, as well as business acumen in management and organizational strategy. My professional experience as a NOC Analyst at Mobileye showcased my ability to maintain critical systems, troubleshoot issues with external clients, and generate insightful reports. This technical capability is balanced by three years of intensive leadership experience as a Combat Soldier and Commander in Givati’s Elite Forces, demonstrating resilience, strong leadership, and operational management skills in high-pressure team environments. I now work as a Data Engineering Project Manager at MyHeritage. Beyond academics and work, I love sports, especially volleyball, which I play on the University's professional team.
+        </p>
+      </div>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="button-row">
+      <button id="viewResumeBtn" class="primary-button">View My Resume</button>
+      <button
+        id="toggleSkillsBtn"
+        class="secondary-button"
+        aria-expanded="false"
+        aria-controls="collapsibleSkills"
+      >
+        Open Skills
+      </button>
+    </div>
+
+    <!-- COLLAPSIBLE SKILLS SECTION -->
+    <section id="collapsibleSkills" class="skills-section" aria-hidden="true">
+      <h2>Technical Skills</h2>
+      <div class="skills-list">
+        <span>Python</span>
+        <span>C/C++</span>
+        <span>Web Development (HTML, CSS, React)</span>
+        <span>Data Analysis</span>
+        <span>SQL</span>
+        <span>Statistics</span>
+        <span>UI/UX</span>
+      </div>
+    </section>
+
+    <!-- USEFUL LINKS -->
+    <div class="links_para">
+      <div>
+        <p class="links_text">Useful Links</p>
+      </div>
+
+      <div class="linkedin_cont">
+        <img src="linkedin_photo.png" alt="LinkedIn" class="linkedin_photo">
+        <a href="https://www.linkedin.com/in/eran-mizrahi-743146256/" class="linkedin" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+
+      <div class="github_cont">
+        <img src="github_photo.png" alt="GitHub" class="github_photo">
+        <a href="https://github.com/EranMiz16" class="github" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+
+      <div class="facebook_cont">
+        <img src="facebook_image.jpg" alt="Facebook" class="facebook_image">
+        <a href="https://www.facebook.com/" class="facebook" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+
+      <div class="instagram_cont">
+        <img src="instagram_image.jpg" alt="Instagram" class="instagram_image">
+        <a href="https://www.instagram.com/" class="instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="footer-content">
+      <p>&copy; 2024 Eran Mizrahi | All rights reserved.</p>
+      <div class="contact-details">
+        <a href="tel:+972526823314">Phone: +972 52-682-3314</a>
+        <a href="mailto:eranmiz16@gmail.com">Email: eranmiz16@gmail.com</a>
+        <span>Address: Jerusalem, Israel</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
